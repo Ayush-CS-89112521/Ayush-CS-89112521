@@ -1,4 +1,4 @@
-# Ayush Srivastav
+# Ayush 
 
 **C++ & Systems Engineering · Open Source · Backend Development**
 
